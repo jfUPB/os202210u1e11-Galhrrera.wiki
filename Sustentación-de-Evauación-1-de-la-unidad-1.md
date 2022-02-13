@@ -29,7 +29,7 @@ Haga click en el link para ver una imagen
 ### Agregar un evento en una lista con un evento
 
 Haga click en el link para ver una imagen
-![Agregar un evento a una lista con un evento](https://ibb.co/QQdZVwV)
+[Agregar un evento a una lista con un evento](https://ibb.co/QQdZVwV)
 
 ### Agregar un evento a una lista con muchos eventos
 
