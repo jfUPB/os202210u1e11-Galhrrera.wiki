@@ -26,6 +26,8 @@ Para agregar eventos, se contemplan 3 casos:
 Haga click en el link para ver una imagen
 [Añadir un evento a una lista vacía](https://ibb.co/b5f73LN)
 
+Se crea la variable local en el stack que apunta a una dirección en la memoria heap con el evento. Apunta a este mismo evento com head y como last
+
 ### Agregar un evento en una lista con un evento
 
 Haga click en el link para ver una imagen
