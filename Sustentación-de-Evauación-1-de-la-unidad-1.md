@@ -42,5 +42,13 @@ Haga click en el link para ver una imagen
 
 El last de la lista apunta al nuevo evento en el heap, al igual que el next del anterior evento last. El next del nuevo evento será NUll.
 
+## Preguntar por eventos
 
+En este caso, se realiza una búsqueda iterativa sobre la lista de eventos, comenzando desde el primero (head) hasta llegar al último evento (cuyo next será null). Lo que hace el método es imprimir en consola los nombres de cada uno de los eventos.
 
+La variable local eventList se encuentra en el stack, mientras que los eventos se encuentran en el heap.
+
+## Eliminar un evento de la lista
+
+Haga  click en el link para ver una imagen
+[Eliminar evento de la lista](https://ibb.co/PWHtgHS)
