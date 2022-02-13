@@ -14,7 +14,7 @@ Durante la solución se reserva espacio en el Heap en las siguientes ocasiones:
 
 ## Crear lista de eventos
 
-![Crear lista de eventos en el método main](https://ibb.co/VTFtYJq)
+[Crear lista de eventos en el método main](https://ibb.co/VTFtYJq)
 
 ## Agregar un evento
 
