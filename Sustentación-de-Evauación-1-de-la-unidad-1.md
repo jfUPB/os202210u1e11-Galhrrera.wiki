@@ -14,6 +14,7 @@ Durante la solución se reserva espacio en el Heap en las siguientes ocasiones:
 
 ## Crear lista de eventos
 
+Haga click en el link para ver una imagen
 [Crear lista de eventos en el método main](https://ibb.co/VTFtYJq)
 
 ## Agregar un evento
@@ -22,7 +23,13 @@ Para agregar eventos, se contemplan 3 casos:
 
 ### Agregar un evento en una lista vacía
 
+Haga click en el link para ver una imagen
+[Añadir un evento a una lista vacía](https://ibb.co/b5f73LN)
+
 ### Agregar un evento en una lista con un evento
+
+Haga click en el link para ver una imagen
+[Agregar un evento a una lista con un evento](https://ibb.co/QQdZVwVA)
 
 ### Agregar un evento a una lista con muchos eventos
 
