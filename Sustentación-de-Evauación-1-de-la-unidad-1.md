@@ -44,6 +44,8 @@ El last de la lista apunta al nuevo evento en el heap, al igual que el next del 
 
 ## Preguntar por eventos
 
+Se quiere retornar los eventos de la lsita e imprimir sus nombres
+
 En este caso, se realiza una búsqueda iterativa sobre la lista de eventos, comenzando desde el primero (head) hasta llegar al último evento (cuyo next será null). Lo que hace el método es imprimir en consola los nombres de cada uno de los eventos.
 
 La variable local eventList se encuentra en el stack, mientras que los eventos se encuentran en el heap.
@@ -52,3 +54,16 @@ La variable local eventList se encuentra en el stack, mientras que los eventos s
 
 Haga  click en el link para ver una imagen
 [Eliminar evento de la lista](https://ibb.co/PWHtgHS)
+
+## Buscar un evento en particular
+
+En este caso, el proceso es muy similar a la pregunta por los eventos, ,solo que en este caso, no se quiere imprimir el nombre de todos los eventos en la lista, sino preguntar si existe un evento en particular e imprimir su nombre si existe u otro mensaje si no es el caso.
+
+Se realiza una busqueda iterativa en el heap comparando cada uno de los nombres de los eventos que hay allí con el nombre que se envía como parámetro, el cual está en el stack.
+Si los nombres coinciden entonces se retornara ese evento desde el heap y se imprime su nombre.
+
+
+## Verificar si se destruye un evento
+
+Este método hace uso de métodos ya explicados, como AddEvent y SearchEvent, por lo que la explicación decada uno de ellas ya debe estar clara. En este método se comparan un par de eventos que se están creando en la memoria stack para validar si es posible eliminar un evento que ya está en la lista de eventos.
+
