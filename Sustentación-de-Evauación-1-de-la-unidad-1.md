@@ -33,10 +33,14 @@ Se crea la variable local en el stack que apunta a una dirección en la memoria 
 Haga click en el link para ver una imagen
 [Agregar un evento a una lista con un evento](https://ibb.co/QQdZVwV)
 
+El last de la lista apunta al nuevo evento en el heap, mientras que el next del evento que ya se encontraba en el heap apunta ahora al nuevo evento creado, cuyo next será Null.
+
 ### Agregar un evento a una lista con muchos eventos
 
 Haga click en el link para ver una imagen
 [Agregar un evento a una lista con varios eventos](https://ibb.co/yh0J4Yr)
+
+El last de la lista apunta al nuevo evento en el heap, al igual que el next del anterior evento last. El next del nuevo evento será NUll.
 
 
 
